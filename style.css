@@ -1,0 +1,16 @@
+body {
+    background: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#pong {
+    background: #111;
+    display: block;
+    border: 2px solid #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 24px #000;
+}
